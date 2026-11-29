@@ -39,9 +39,9 @@ React, Vite, Three.js, React Three Fiber, Drei, Tailwind CSS/PostCSS, and Lucide
 - `src/assets/` — imported source assets
 - `public/` — public images, certificates, CV, and icons
 
-## Internship demo
+## Demo video
 
-Record an end-to-end walkthrough showing the site at desktop and mobile widths. Begin with a two-second static title card displaying: **Abdulrahman Elsaid Mohammed · Web Development and Designing · Personal Portfolio**. Add the demo video link and screenshots here before submission.
+Watch the walkthrough on LinkedIn: https://www.linkedin.com/feed/update/urn:li:activity:7529296127083466752/
 
 ## Screenshots
 
