@@ -19,9 +19,9 @@ Open `index.html` in a modern browser. The project uses vanilla JavaScript and h
 
 The input is first converted to Kelvin. Celsius is `K − 273.15`; Fahrenheit is `C × 9/5 + 32`. Any value below `0 K` is rejected as physically impossible.
 
-## Demo checklist
+## Demo video
 
-Show conversions from each starting scale, a decimal input, and the below-absolute-zero error. Start with a two-second title card: Abdulrahman Elsaid Mohammed · Web Development and Designing · Temperature Converter.
+Watch the walkthrough on LinkedIn: https://www.linkedin.com/feed/update/urn:li:activity:7532845840831410176/
 
 ## Screenshots
 
