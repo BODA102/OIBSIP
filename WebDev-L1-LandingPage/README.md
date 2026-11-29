@@ -15,9 +15,9 @@ Open `index.html` in a modern browser. The page uses semantic HTML and CSS only;
 - Responsive layouts for desktop, tablet, and mobile widths
 - Consistent earth-tone palette and paired serif/sans-serif typography
 
-## Demo checklist
+## Demo video
 
-Record the page at desktop and mobile widths. Start with a two-second title card: Abdulrahman Elsaid Mohammed · Web Development and Designing · Landing Page.
+Watch the walkthrough on LinkedIn: https://www.linkedin.com/feed/update/urn:li:activity:7529291458336546816/
 
 ## Screenshots
 
